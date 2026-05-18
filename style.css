@@ -1,0 +1,218 @@
+/* RESET */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#050505;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+header{
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:25px 8%;
+  position:fixed;
+  top:0;
+  left:0;
+  backdrop-filter:blur(10px);
+  background:rgba(0,0,0,0.4);
+  z-index:1000;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:bold;
+  letter-spacing:3px;
+  color:#3b82f6;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:25px;
+  transition:0.3s;
+  font-size:15px;
+}
+
+nav a:hover{
+  color:#3b82f6;
+}
+
+/* HERO */
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:120px 20px;
+  position:relative;
+}
+
+.hero-content{
+  max-width:900px;
+  z-index:2;
+}
+
+.small-text{
+  color:#3b82f6;
+  letter-spacing:4px;
+  margin-bottom:20px;
+  font-size:14px;
+}
+
+.hero h1{
+  font-size:72px;
+  line-height:1.1;
+  margin-bottom:25px;
+}
+
+.hero-description{
+  color:#b5b5b5;
+  font-size:20px;
+  line-height:1.7;
+  max-width:700px;
+  margin:auto;
+  margin-bottom:40px;
+}
+
+/* BUTTONS */
+
+.hero-buttons{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.primary-btn,
+.secondary-btn,
+#ctaButton{
+
+  padding:16px 34px;
+  border:none;
+  border-radius:12px;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.primary-btn{
+  background:#3b82f6;
+  color:white;
+}
+
+.secondary-btn{
+  background:transparent;
+  border:1px solid #333;
+  color:white;
+}
+
+.primary-btn:hover,
+.secondary-btn:hover,
+#ctaButton:hover{
+  transform:translateY(-4px);
+}
+
+/* GLOW EFFECT */
+
+.hero-glow{
+  width:500px;
+  height:500px;
+  background:#2563eb;
+  position:absolute;
+  border-radius:50%;
+  filter:blur(180px);
+  opacity:0.25;
+}
+
+/* SERVICES */
+
+.services{
+  padding:120px 8%;
+}
+
+.section-title{
+  color:#3b82f6;
+  letter-spacing:3px;
+  margin-bottom:50px;
+}
+
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:#111111;
+  padding:40px;
+  border:1px solid #1f1f1f;
+  border-radius:20px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  border-color:#3b82f6;
+}
+
+.card h3{
+  margin-bottom:15px;
+  font-size:24px;
+}
+
+.card p{
+  color:#9f9f9f;
+  line-height:1.7;
+}
+
+/* CTA */
+
+.cta{
+  padding:120px 20px;
+  text-align:center;
+}
+
+.cta h2{
+  font-size:48px;
+  margin-bottom:30px;
+}
+
+#ctaButton{
+  background:#3b82f6;
+  color:white;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  nav{
+    display:none;
+  }
+
+  .hero h1{
+    font-size:46px;
+  }
+
+  .hero-description{
+    font-size:17px;
+  }
+
+  .cta h2{
+    font-size:34px;
+  }
+
+}
